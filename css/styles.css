@@ -1,0 +1,169 @@
+.logo {
+  transition: opacity 0.4s ease;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.logo:active {
+  opacity: 0.4;
+}
+
+/* *:focus {
+  outline: 3.5px orange solid;
+  outline-offset: 3px;
+} */
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 5px solid #FF7500;
+}
+
+.site-header-actions {
+  display: flex;
+  align-items: center;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.link-style {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+}
+
+.site-link {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: black;
+  transition: color 0.4s ease,
+  opacity 0.4s ease;
+
+}
+
+.site-link:hover {
+  color: #FF7500;
+}
+
+.site-link:active {
+  opacity: 0.6;
+}
+
+.main-link {
+  width: 150px;
+  font-size: 13px;
+  font-weight: bolder;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+padding: 12px 24px;
+  border-radius: 4px;
+  background-color: #FF7500;
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.4s ease;
+}
+
+.main-link:hover {
+  opacity: 0.8;
+}
+
+.main-link:active {
+  opacity: 0.6;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #252420;
+  color: white;
+}
+
+.hero-2 {
+  width: 510px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.kitob {
+  width: 370px;
+  height:370px;
+  border-radius: 10px;
+}
+
+.orange-line {
+  width: 80px;
+  height: 3px;
+  border: none;
+  background-color: #FF7500;
+}
+
+.section-2 {
+  padding: 90px;
+}
+
+.site-question {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 200px;
+  background-color: #FF750033;
+}
+
+.icon-part {
+  padding: 40px;
+}
+
+.hero-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #252420;
+  color: white;
+}
+
+.footer {
+  background: #F8F8F8;
+
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+
+}
+
+.site-footer-link {
+  line-height: 1px;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+.links-row {
+  display: flex;
+}
+
+.social-icon a{
+  color: #252420;
+}
+
+.social-icon a:hover {
+  color: #FF7500;
+}
+
+.social-icon a:active {
+  opacity: 0.6;
+}
